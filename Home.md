@@ -1,0 +1,2 @@
+Welcome to the psycho-peth wiki!
+In this site we talk about psychology and things related to psychology understanding ourselves in a better way and also understanding others in a right way maintain good relationships. So let's get started!🌟 
